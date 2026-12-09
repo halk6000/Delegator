@@ -6,7 +6,7 @@ Status: plan techniczny z 8 grudnia 2026 r. — nie jest opisem wdrożonych funk
 - [ ] Zinwentaryzować instrukcje i pliki konfiguracyjne, ustalić ich faktyczne użycie, zależności oraz koszt kontekstu.
 - [ ] Rejestrować źródła kontekstu, rozmiar wejścia i wyjścia, wywołania narzędzi, powtórzenia, czas i wyniki. Rozróżniać rzeczywiste metryki dostawcy od szacunków; nie zapisywać sekretów.
 - [ ] Usunąć zbędne i powielone instrukcje, dobierać skille do zadania, ograniczyć historię do potrzebnych fragmentów. Nie pogarszać jakości.
-  - Postęp (latest-next-etap-293): usunięte powielone instrukcje i doprecyzowane niejasne; skille 3D dołączane tylko do zadań 3D (sprawdzone w kodzie); historia przy nowej sesji zachowuje początek i koniec odpowiedzi. Pomiar (bez wywołań modeli): instrukcje stałe krótsze o 4–5,4% (ok. 13–27 tokenów na sesję). Otwarte: wyłączenie zbędnych wtyczek (szac. ok. 2 100 tokenów na sesję), pomiar na rzeczywistych zadaniach.
+  - Postęp (latest-next-etap-293): usunięte powielone instrukcje i doprecyzowane niejasne; skille 3D dołączane tylko do zadań 3D (sprawdzone w kodzie); historia przy nowej sesji zachowuje początek i koniec odpowiedzi. Pomiar (bez wywołań modeli): instrukcje stałe krótsze o 4–5,4% (ok. 13–27 tokenów na sesję). Wtyczki Codexa dobierane do treści zadania (wdrożone 2026-12-09): krótkie zadanie tekstowe 21 798 → 19 694 tokenów (−2 104, −9,65%; 2 powtórzenia, gpt-6-astra). Otwarte: pomiar na rzeczywistych zadaniach z dokumentami/PDF.
 - [ ] Porównać efektywność przed zmianami i po nich na identycznych zadaniach.
 
 ## 2. Hierarchia agentów i delegowanie
