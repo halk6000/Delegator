@@ -6,6 +6,7 @@ Status: plan techniczny z 8 grudnia 2026 r. — nie jest opisem wdrożonych funk
 - [ ] Zinwentaryzować instrukcje i pliki konfiguracyjne, ustalić ich faktyczne użycie, zależności oraz koszt kontekstu.
 - [ ] Rejestrować źródła kontekstu, rozmiar wejścia i wyjścia, wywołania narzędzi, powtórzenia, czas i wyniki. Rozróżniać rzeczywiste metryki dostawcy od szacunków; nie zapisywać sekretów.
 - [ ] Usunąć zbędne i powielone instrukcje, dobierać skille do zadania, ograniczyć historię do potrzebnych fragmentów. Nie pogarszać jakości.
+  - Postęp (latest-next-etap-293): usunięte powielone instrukcje i doprecyzowane niejasne; skille 3D dołączane tylko do zadań 3D (sprawdzone w kodzie); historia przy nowej sesji zachowuje początek i koniec odpowiedzi. Otwarte: wyłączenie zbędnych wtyczek, pomiar przed/po.
 - [ ] Porównać efektywność przed zmianami i po nich na identycznych zadaniach.
 
 ## 2. Hierarchia agentów i delegowanie
