@@ -4,6 +4,8 @@ Zmiany udokumentowane w repozytorium. Wersja aplikacji nie została jeszcze ozna
 
 ## Nieopublikowane
 
+- 2026-12-09: Wtyczki Codexa dobierane do zadania: dokumenty, PDF, arkusze, prezentacje, szablony i wykresy włączane tylko, gdy treść zadania na nie wskazuje; własna przeglądarka i computer-use Codexa wyłączone (Delegator ma `browser_*`). Mniej instrukcji w kontekście sesji. Test: test-wtyczki-kontekst.
+- 2026-12-09: Zlecenia ZLEC mogą mieć wiele linii (do pustej linii, z wyjątkiem list, wcięć i „Kryterium”); wcześniej miniagent dostawał tylko pierwszą linię. Test: test-zlec-wieloliniowy.
 - 2026-12-09: Słownik fraz w promptach: krótsza legenda słownika, do trzech fraz zamiast dwóch (tylko gdy oszczędza tokeny) i stabilne kody przy wznowieniu sesji; odpowiedź modelu dekodowana do oryginalnych fraz. Testy: test-dictionary-literal-code, test-dictionary-reuse-live.
 - 2026-12-09: Kolejka wątków: komunikat podaje pozycję zadania w kolejce oraz osobno czas oczekiwania i wykonania; przy wyłączonej autokontynuacji zadanie wstrzymane limitem jest oznaczone jako czekające na ręczne wysłanie. Test: test-kolejka-status.
 - 2026-12-09: Każde zlecenie wykonawcy dostaje własny katalog wynikowy (`zlecenia/<id>`), żeby spóźniony miniagent nie nadpisał plików innego zlecenia. Test: test-zlecenia-katalog.
