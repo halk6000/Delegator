@@ -4,6 +4,13 @@ Zmiany udokumentowane w repozytorium. Wersja aplikacji nie została jeszcze ozna
 
 ## Nieopublikowane
 
+- 2026-12-09: Lokalny model Qwen 4 (`qwen4:latest`) zamiast `qwen3-coder:30b`; poprawione wywołania narzędzi. Testy: test-qwen-tools-live, test-qwen-agent-live, test-qwen4-jakosc-live.
+- 2026-12-09: Astra wybierana automatycznie tylko do prac nad modelami 3D; w pozostałych przypadkach i w sztafecie po Opusie — Sol 6.2. Test: test-astra-3d.
+- 2026-12-09: Miniagenci nie pojawiają się na bocznej liście agentów (widoczni w podczatach wątku nadrzędnego); instrukcja miniagenta zakazuje ZLEC.
+- 2026-12-09: Wątek główny wznawia pracę po raporcie testera także wtedy, gdy w jego kolejce czekają zadania dla dostawcy z zablokowanym limitem.
+- 2026-12-09: Zaległe wyniki miniagentów trafiają do kierownika jedną wiadomością; wyniki ze starszego cyklu są pomijane. Test: test-laczenie-wynikow.
+- 2026-12-09: Raport testera cyklu zapisywany jako `WERYFIKACJA-c<cykl>.md` (bez nadpisywania poprzednich).
+
 - 2026-12-09: Wtyczki Codexa dobierane do zadania: dokumenty, PDF, arkusze, prezentacje, szablony i wykresy włączane tylko, gdy treść zadania na nie wskazuje; własna przeglądarka i computer-use Codexa wyłączone (Delegator ma `browser_*`). Mniej instrukcji w kontekście sesji. Test: test-wtyczki-kontekst.
 - 2026-12-09: Zlecenia ZLEC mogą mieć wiele linii (do pustej linii, z wyjątkiem list, wcięć i „Kryterium”); wcześniej miniagent dostawał tylko pierwszą linię. Test: test-zlec-wieloliniowy.
 - 2026-12-09: Słownik fraz w promptach: krótsza legenda słownika, do trzech fraz zamiast dwóch (tylko gdy oszczędza tokeny) i stabilne kody przy wznowieniu sesji; odpowiedź modelu dekodowana do oryginalnych fraz. Testy: test-dictionary-literal-code, test-dictionary-reuse-live.
