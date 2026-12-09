@@ -4,6 +4,7 @@ Zmiany udokumentowane w repozytorium. Wersja aplikacji nie została jeszcze ozna
 
 ## Nieopublikowane
 
+- 2026-12-09: Audyt promptów, etap 1: usunięto zdublowaną regułę AutoCelu z instrukcji wspólnych, ujednolicono regułę kopii u wykonawcy, doprecyzowano ścieżki skilli i zakładanie repo przez gh, skrócono instrukcje kierownika i przeglądarki (wydanie latest-next-etap-250 jeszcze bez tych zmian).
 - 2026-12-09: Zaznaczono w `NADCHODZACA_AKTUALIZACJA.md` punkty potwierdzone kodem Delegatora: rola kierownika z miniagentami (pkt 2) i reguła trzech prób (pkt 5).
 
 ## Bez oznaczonej wersji — 2026-11-18
