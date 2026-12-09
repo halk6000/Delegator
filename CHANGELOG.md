@@ -4,6 +4,7 @@ Zmiany udokumentowane w repozytorium. Wersja aplikacji nie została jeszcze ozna
 
 ## Nieopublikowane
 
+- 2026-12-09: Każde zlecenie wykonawcy dostaje własny katalog wynikowy (zlecenia<id>), żeby spóźniony miniagent nie nadpisał plików innego zlecenia. Test: test-zlecenia-katalog.
 - 2026-12-09: Zlecenia ZLEC w AutoCelu: kolejny etap czeka, aż miniagenci cyklu skończą (bez pustych zapytań do kierownika); kierownik budzi się raz po ostatnim wyniku, także po błędzie i po restarcie programu (przerwane zlecenia oznaczone „bez raportu”). Testy: test-cykl-czeka, test-cykl-restart.
 - 2026-12-09: Audyt promptów: przy nowej sesji (zmiana modelu, rotacja) historia zachowuje z odpowiedzi modelu początek i koniec (wynik i następny krok) zamiast samego początku; limit 400 znaków bez zmian.
 - 2026-12-09: Audyt promptów, etap 1: usunięto zdublowaną regułę AutoCelu z instrukcji wspólnych, ujednolicono regułę kopii u wykonawcy, doprecyzowano ścieżki skilli i zakładanie repo przez gh, skrócono instrukcje kierownika i przeglądarki (wydanie latest-next-etap-250 jeszcze bez tych zmian).
