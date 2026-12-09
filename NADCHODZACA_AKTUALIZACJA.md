@@ -13,7 +13,7 @@ Status: plan techniczny z 8 grudnia 2026 r. — nie jest opisem wdrożonych funk
 - [ ] Delegator zarządza kolejką, przydziałem, budżetem i kolejnością; pozwala agentom delegować prostsze podzadania tańszym modelom zamiast samodzielnie wykonywać wszystko.
 - [ ] Wykonawca dostaje cel projektu w skrócie, własny zakres, potrzebne pliki, kontrakty i kryteria ukończenia.
 - [ ] Weryfikator sprawdza wynik. Ograniczyć głębokość delegowania, liczbę prób, koszty i konflikty równoległych zmian. Nie dublować pracy.
-- [ ] Duży model rozwiązuje trudne problemy i planuje, małe modele realizują zadania adekwatne do kompetencji.
+- [x] Duży model rozwiązuje trudne problemy i planuje, małe modele realizują zadania adekwatne do kompetencji. (dowód: `latest-next/zrodla/delegator/preamble.cjs` l. 28 — kierownik planuje i zleca; `latest-next/zrodla/delegator/core-threads.cjs` l. 219–220 — miniagent domyślnie najlżejszy, mocniejszy tylko na żądanie; `latest-next/zrodla/delegator/core.cjs` l. 126 — po 3 zgłoszeniach ASK_GOAL eskalacja do najmocniejszego modelu)
 
 ## 3. Wspólna pamięć i kontrakty kodu
 - [ ] Automatyczny indeks plików, klas, metod, zmiennych, interfejsów i zależności z lokalizacją oraz rewizją Git.
@@ -27,7 +27,7 @@ Status: plan techniczny z 8 grudnia 2026 r. — nie jest opisem wdrożonych funk
 - [ ] Stosować krótkie reguły doboru narzędzi, a tam, gdzie to uzasadnione, wymuszać je w warstwie wykonawczej.
 
 ## 5. Reguła trzech prób i odbiór rezultatu
-- [ ] Po pierwszej porażce poprawka; po drugiej analiza przyczyny i zmiana podejścia; po trzeciej nieudanej próbie osiągnięcia tego samego wymagania zmiana wykonawcy lub eskalacja.
+- [x] Po pierwszej porażce poprawka; po drugiej analiza przyczyny i zmiana podejścia; po trzeciej nieudanej próbie osiągnięcia tego samego wymagania zmiana wykonawcy lub eskalacja. (dowód: `latest-next/zrodla/delegator/preamble.cjs` l. 13 — reguła 3 prób; `latest-next/zrodla/delegator/core.cjs` l. 440 — licznik powtórek, od 3. eskalacja; l. 126 — eskalacja do mocniejszego modelu)
 - [ ] Liczyć powtórne zgłoszenia tego samego problemu przez użytkownika, nie każdą normalną nieudaną operację diagnostyczną. Licznik dotyczy wymagania, nie wiadomości; ograniczyć też łączny budżet prób.
 - [ ] Przekazać następcy wymagania, stan kodu, wyniki testów i historię nieudanych metod.
 - [ ] Sprawdzać efekt w uruchomionym programie, a nie tylko kompilację. W zadaniach 3D sprawdzać zachowanie narzędzia i wynik wizualny, jeśli dostępne są odpowiednie narzędzia. Brak możliwości testu jawnie raportować.
